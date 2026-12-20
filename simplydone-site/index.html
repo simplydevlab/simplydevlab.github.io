@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Notido · Simple To-Do List and Notes App for iPhone</title>
+    <meta name="description" content="Notido is a deliberately simple app for to-do lists and notes on iPhone and iPad. Lists, tasks, notes, reminders and routines. Free, with no account. Your lists and notes stay on your iPhone." />
+    <link rel="canonical" href="https://0xdevlab.github.io/simplydone-site/" />
+    <meta name="theme-color" content="#0b0b0c" />
+    <meta name="apple-itunes-app" content="app-id=6815755294" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Notido" />
+    <meta property="og:title" content="Notido · To-do lists and notes, kept simple" />
+    <meta property="og:description" content="Lists, tasks, notes, reminders and routines, kept simple. Free, with no account. Your lists and notes stay on your iPhone." />
+    <meta property="og:url" content="https://0xdevlab.github.io/simplydone-site/" />
+    <meta property="og:image" content="https://0xdevlab.github.io/simplydone-site/todo/images/icon.png" />
+    <meta property="og:image:alt" content="Notido app icon" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preload" as="image" href="todo/images/home.webp" />
+    <link rel="stylesheet" href="landing.css" />
+    <script>document.documentElement.classList.add('js');</script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Notido",
+        "alternateName": "SimplyDone - ToDo & Tasks",
+        "description": "A deliberately simple app for to-do lists and notes. Lists, tasks, notes, reminders and routines. Free, with no account. Your lists and notes stay on your iPhone.",
+        "url": "https://0xdevlab.github.io/simplydone-site/",
+        "image": "https://0xdevlab.github.io/simplydone-site/todo/images/icon.png",
+        "operatingSystem": "iOS",
+        "applicationCategory": "ProductivityApplication",
+        "installUrl": "https://apps.apple.com/app/id6815755294",
+        "softwareVersion": "3.0.0",
+        "inLanguage": ["en", "es", "ja", "ko", "th", "vi", "zh-Hans"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="m" viewBox="253 250 518 520"><path d="M313 720 V390 L485 720 L710 300" fill="none" stroke="#e9a93a" stroke-width="82" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+    <symbol id="check" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+    <symbol id="apple" viewBox="0 0 17 20"><path fill="currentColor" d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9C3.6 4.8 2 5.8 1.1 7.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 2 2.7 3.4 2.6 1.4-.1 1.9-.9 3.5-.9s2.1.9 3.5.9c1.5 0 2.4-1.3 3.3-2.6 1-1.5 1.4-2.9 1.5-3-.1 0-2.9-1.1-2.9-4.4zM11.5 3c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.2.1 2.3-.6 3-1.5z" /></symbol>
+  </defs>
+</svg>
+
+<!-- Nav -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Notido, back to top">
+      <svg class="mark glow"><use href="#m" /></svg>Notido
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#tour">Tour</a>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="todo/changelog/">What's New</a>
+      <a class="btn" href="https://apps.apple.com/app/id6815755294">
+        <svg><use href="#apple" /></svg>Get the app
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <a class="pill rise" style="--i:0" href="todo/changelog/">
+          <b>3.0</b> SimplyDone is now Notido <span class="arrow">→</span>
+        </a>
+        <h1 class="rise" style="--i:1">Your lists and notes, <em>kept simple.</em></h1>
+        <p class="lead rise" style="--i:2">A deliberately simple app for to-do lists and notes. Free, with no account, and everything stays on your iPhone.</p>
+        <div class="cta-row rise" style="--i:3">
+          <a class="store" href="https://apps.apple.com/app/id6815755294">
+            <img src="todo/images/app-store-black.svg" width="150" height="50" alt="Download on the App Store" />
+          </a>
+          <p class="meta"><span>Free for iPhone and iPad</span>Remove ads with a one-time purchase</p>
+        </div>
+        <div class="facts rise" style="--i:4">
+          <div><strong>No account</strong>Just start</div>
+          <div><strong>On-device</strong>Private by design</div>
+          <div><strong>7 languages</strong>From day one</div>
+        </div>
+      </div>
+
+      <div class="hero-art" id="heroArt" aria-hidden="true">
+        <div class="phone back" data-depth="0.05">
+          <div class="screen"><img src="todo/images/note.webp" width="660" height="1435" alt="" /></div>
+        </div>
+        <div class="phone front" data-depth="-0.04">
+          <div class="screen"><img src="todo/images/home.webp" width="660" height="1435" alt="" fetchpriority="high" /></div>
+        </div>
+        <div class="chip a">
+          <span class="dot" style="background:rgba(48,209,88,.16);color:var(--green)"><svg><use href="#check" /></svg></span>
+          <div><strong data-count="59">59</strong>done this week</div>
+        </div>
+        <div class="chip c">
+          <span class="dot" style="background:rgba(255,159,10,.16);color:var(--orange)">
+            <svg viewBox="0 0 20 20"><path fill="currentColor" d="M10.6 1.5c.4 2.6-1 4.1-2.3 5.5C7 8.4 5.5 9.9 5.5 12.4a4.5 4.5 0 009 0c0-1.6-.6-2.8-1.3-3.8-.2 1-.8 1.8-1.7 2.2.6-3.1-.3-6.6-.9-9.3z"/></svg>
+          </span>
+          <div><strong>36 days</strong>in a row</div>
+        </div>
+        <div class="chip b">
+          <span class="dot" style="background:rgba(10,132,255,.16);color:var(--blue)">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8a5 5 0 0110 0c0 4 1.5 5 1.5 5h-13S5 12 5 8M8.5 16a1.6 1.6 0 003 0"/></svg>
+          </span>
+          <div><strong style="font-size:15px">Expense report</strong>Up Next · 2 left</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rename band -->
+  <section class="rename">
+    <div class="wrap">
+      <div class="card reveal">
+        <div class="names">
+          <span class="old">SimplyDone</span>
+          <span class="to">→</span>
+          <span class="new"><svg class="mark glow"><use href="#m" /></svg>Notido</span>
+        </div>
+        <p>Same app, new name and icon, for an app that keeps both your lists and your notes. Your lists, notes and Pro stay just as they were.</p>
+        <a class="link" href="todo/changelog/">What's new in 3.0 <span>→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tour -->
+  <section class="tour" id="tour">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="kicker">A quick tour</span>
+        <h2>Everything you need. <em>Nothing you don't.</em></h2>
+        <p class="lead">Lists, tasks, notes, reminders and routines, in four tabs at the bottom of the screen.</p>
+      </div>
+
+      <div class="tour-grid">
+        <div class="chapters">
+          <article class="chapter" data-screen="0" data-halo="rgba(233,169,58,.22)">
+            <span class="num">01 · HOME</span>
+            <h3>Your day, at a glance.</h3>
+            <p>Up Next shows what's overdue or due today. Pinned lists sit on top, with your week and your streak right beside them. Choose what Home shows in Settings.</p>
+            <div class="tags"><span class="tag"><i style="background:var(--gold)"></i>Up Next</span><span class="tag"><i style="background:var(--green)"></i>Pinned</span><span class="tag"><i style="background:var(--orange)"></i>Streak</span></div>
+            <div class="phone inline-phone"><div class="screen"><img src="todo/images/home.webp" width="660" height="1435" alt="Home: this week's done count and streak, pinned lists, and Up Next" loading="lazy" /></div></div>
+          </article>
+
+          <article class="chapter" data-screen="1" data-halo="rgba(10,132,255,.2)">
+            <span class="num">02 · LISTS</span>
+            <h3>Every list, one tab.</h3>
+            <p>The Lists tab shows all your lists in one place. Search them, show only Pinned, Active or Completed ones, or pick a group.</p>
+            <div class="tags"><span class="tag"><i style="background:var(--blue)"></i>Search</span><span class="tag"><i style="background:var(--purple)"></i>Groups</span><span class="tag"><i style="background:var(--green)"></i>Filters</span></div>
+            <div class="phone inline-phone"><div class="screen"><img src="todo/images/lists-tab.webp" width="660" height="1435" alt="The Lists tab: a search field, Pinned, Active and Completed filters, and lists by group" loading="lazy" /></div></div>
+          </article>
+
+          <article class="chapter" data-screen="2" data-halo="rgba(48,209,88,.2)">
+            <span class="num">03 · STEPS</span>
+            <h3>Break it into small steps.</h3>
+            <p>Turn any task into a short checklist. Each step has its own tick, and a description or photos if you like. Tick the last one and the task is done.</p>
+            <div class="tags"><span class="tag"><i style="background:var(--green)"></i>Steps</span><span class="tag"><i style="background:var(--blue)"></i>Descriptions</span><span class="tag"><i style="background:var(--orange)"></i>Photos</span></div>
+            <div class="phone inline-phone"><div class="screen"><img src="todo/images/workout.webp" width="660" height="1435" alt="A workout list whose tasks open into steps" loading="lazy" /></div></div>
+          </article>
+
+          <article class="chapter" data-screen="3" data-halo="rgba(191,90,242,.2)">
+            <span class="num">04 · NOTES</span>
+            <h3>Jot it down. <em>Link your lists.</em></h3>
+            <p>Write notes with bold, italic, highlights and bullets, and add as many photos as you need. Link a note to the lists it's about, and sort notes into folders.</p>
+            <div class="tags"><span class="tag"><i style="background:var(--purple)"></i>Formatting</span><span class="tag"><i style="background:var(--gold)"></i>Folders</span><span class="tag"><i style="background:var(--blue)"></i>Linked lists</span></div>
+            <div class="phone inline-phone"><div class="screen"><img src="todo/images/note.webp" width="660" height="1435" alt="A note planning a Tokyo trip, linked to two lists" loading="lazy" /></div></div>
+          </article>
+
+          <article class="chapter" data-screen="4" data-halo="rgba(48,209,88,.22)">
+            <span class="num">05 · ROUTINES</span>
+            <h3>Make it a routine.</h3>
+            <p>Repeat a list every day, every week, monthly or on dates you pick. Done tasks start fresh, and History keeps every day, your average and your best run.</p>
+            <div class="tags"><span class="tag"><i style="background:var(--green)"></i>Repeats</span><span class="tag"><i style="background:var(--gold)"></i>History</span><span class="tag"><i style="background:var(--orange)"></i>Best run</span></div>
+            <div class="phone inline-phone"><div class="screen"><img src="todo/images/history.webp" width="660" height="1435" alt="History of a daily morning routine: a calendar of the days kept" loading="lazy" /></div></div>
+          </article>
+        </div>
+
+        <div class="tour-stage" aria-hidden="true">
+          <div class="sticky" id="stage">
+            <div class="phone">
+              <div class="screen" id="stageScreen">
+                <img class="on" src="todo/images/home.webp" width="660" height="1435" alt="" />
+                <img src="todo/images/lists-tab.webp" width="660" height="1435" alt="" loading="lazy" />
+                <img src="todo/images/workout.webp" width="660" height="1435" alt="" loading="lazy" />
+                <img src="todo/images/note.webp" width="660" height="1435" alt="" loading="lazy" />
+                <img src="todo/images/history.webp" width="660" height="1435" alt="" loading="lazy" />
+              </div>
+            </div>
+            <div class="rail" id="rail">
+              <button class="on" tabindex="-1"></button><button tabindex="-1"></button><button tabindex="-1"></button><button tabindex="-1"></button><button tabindex="-1"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <div class="wrap">
+      <div class="head center reveal">
+        <span class="kicker">Kept simple</span>
+        <h2>Small details that <em>add up.</em></h2>
+      </div>
+
+      <div class="bento">
+        <div class="cell wide reveal" style="--i:0">
+          <span class="icon" style="color:var(--orange)"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 0112 0c0 5 2 6.5 2 6.5H4S6 14 6 9M10 19a2 2 0 004 0" /></svg></span>
+          <h3>Never miss a thing.</h3>
+          <p>Set a reminder on any task. See what's up next, with anything overdue on top, and check a task off right from its notification.</p>
+          <div class="peek"><div class="phone"><div class="screen"><img src="todo/images/reminders.webp" width="660" height="1435" alt="The Reminders page, with what's overdue on top and the next reminder" loading="lazy" /></div></div></div>
+        </div>
+
+        <div class="cell wide reveal" style="--i:1">
+          <span class="icon" style="color:var(--purple)"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 005-5c0-4-4-7.2-9-7.2z" /><circle cx="7.5" cy="11" r="1" /><circle cx="10.5" cy="7" r="1" /><circle cx="15" cy="7.5" r="1" /></svg></span>
+          <h3>Make every list yours.</h3>
+          <p>40 icons, your groups' colors, and any repeat: daily, weekly, every 2 weeks, monthly, twice a month or on dates you pick.</p>
+          <div class="peek"><div class="phone"><div class="screen"><img src="todo/images/editlist.webp" width="660" height="1435" alt="Editing a trip list: its icon, group and repeat" loading="lazy" /></div></div></div>
+        </div>
+
+        <div class="cell reveal" style="--i:0">
+          <span class="icon" style="color:var(--green)"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" /><path d="M8 10.5V7.5a4 4 0 018 0v3" /></svg></span>
+          <h3>Yours, and only yours.</h3>
+          <p>Lists, notes and photos are saved only on your device. No account to create, and nothing you write is shared with advertisers.</p>
+        </div>
+
+        <div class="cell reveal" style="--i:1">
+          <span class="icon" style="color:var(--gold)"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" /></svg></span>
+          <h3>Progress and streak</h3>
+          <p>See what you finished this week, split by group, and how many days in a row you've kept it up.</p>
+          <div class="bars" aria-hidden="true">
+            <span><i style="height:30%;background:var(--green)"></i><i style="height:14%;background:var(--blue);transition-delay:.1s"></i></span>
+            <span><i style="height:44%;background:var(--green);transition-delay:.05s"></i><i style="height:18%;background:var(--purple);transition-delay:.15s"></i></span>
+            <span><i style="height:38%;background:var(--green);transition-delay:.1s"></i><i style="height:22%;background:var(--blue);transition-delay:.2s"></i></span>
+            <span><i style="height:52%;background:var(--green);transition-delay:.15s"></i><i style="height:16%;background:var(--purple);transition-delay:.25s"></i></span>
+            <span><i style="height:40%;background:var(--green);transition-delay:.2s"></i><i style="height:28%;background:var(--blue);transition-delay:.3s"></i></span>
+            <span><i style="height:34%;background:var(--green);transition-delay:.25s"></i><i style="height:12%;background:var(--purple);transition-delay:.35s"></i></span>
+            <span><i style="height:46%;background:var(--green);transition-delay:.3s"></i><i style="height:30%;background:var(--orange);transition-delay:.4s"></i></span>
+          </div>
+        </div>
+
+        <div class="cell reveal" style="--i:2">
+          <span class="icon" style="color:var(--blue)"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="2" /><path d="M8.2 16.8a5.4 5.4 0 117.6 0M5.3 19.7a9.5 9.5 0 1113.4 0" /></svg></span>
+          <h3>Share with AirDrop</h3>
+          <p>Send a list to another iPhone or iPad, with its tasks and steps. It opens right in Notido.</p>
+        </div>
+
+        <div class="cell reveal" style="--i:0">
+          <span class="icon" style="color:var(--orange)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" /><circle cx="9" cy="10" r="1.6" /><path d="M21 15l-5-4.5L6 19" /></svg></span>
+          <h3>Photos and descriptions</h3>
+          <p>Add a description or photos to any task, so the details are right where you need them.</p>
+        </div>
+
+        <div class="cell reveal" style="--i:1">
+          <span class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><path d="M12 3.5v17a8.5 8.5 0 000-17z" fill="currentColor" /></svg></span>
+          <h3>Light and dark</h3>
+          <p>Dark by default, with a light mode when you'd rather. Haptics can be switched off too.</p>
+          <div class="theme-dot" aria-hidden="true"><span class="d"><i class="t"></i>Dark</span><span class="l"><i></i>Light</span></div>
+        </div>
+
+        <div class="cell reveal" style="--i:2">
+          <span class="icon" style="color:var(--purple)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><path d="M3.5 12h17M12 3.5c2.4 2.4 3.5 5.2 3.5 8.5s-1.1 6.1-3.5 8.5c-2.4-2.4-3.5-5.2-3.5-8.5S9.6 5.9 12 3.5z" /></svg></span>
+          <h3>7 languages</h3>
+          <p>English, Spanish, Japanese, Korean, Thai, Vietnamese and Simplified Chinese.</p>
+          <div class="marquee" aria-hidden="true">
+            <div>
+              <span>Lists &amp; notes</span><span>Listas y notas</span><span>リストとメモ</span><span>목록과 메모</span><span>รายการและโน้ต</span><span>Danh sách &amp; ghi chú</span><span>清单和笔记</span>
+              <span>Lists &amp; notes</span><span>Listas y notas</span><span>リストとメモ</span><span>목록과 메모</span><span>รายการและโน้ต</span><span>Danh sách &amp; ghi chú</span><span>清单和笔记</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- iPad -->
+  <section class="ipad-band">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="kicker">iPad</span>
+        <h2 style="margin:14px 0 14px">Right at home <em>on iPad.</em></h2>
+        <p class="lead">The bigger screen shows every group and every note at a glance.</p>
+        <ul>
+          <li><svg><use href="#check" /></svg>Group cards with what's due in each</li>
+          <li><svg><use href="#check" /></svg>Notes with their linked lists, side by side</li>
+          <li><svg><use href="#check" /></svg>The same tabs, the same simple app</li>
+        </ul>
+      </div>
+      <div class="tablet reveal" style="--i:1">
+        <div class="screen"><img src="todo/images/ipad-home-groups.webp" width="1120" height="1493" alt="Notido on iPad: group cards and notes on Home" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing" id="pricing">
+    <div class="wrap">
+      <div class="head center reveal">
+        <span class="kicker">Pricing</span>
+        <h2>Free, with an option <em>to remove ads.</em></h2>
+      </div>
+      <div class="plans">
+        <div class="plan reveal" style="--i:0">
+          <span class="label">Free</span>
+          <div class="price">$0</div>
+          <p>Everything, with a small banner ad that keeps it free.</p>
+          <ul>
+            <li><svg><use href="#check" /></svg>Unlimited lists, tasks and notes</li>
+            <li><svg><use href="#check" /></svg>Note folders, formatting and photos</li>
+            <li><svg><use href="#check" /></svg>Steps and repeating lists with History</li>
+            <li><svg><use href="#check" /></svg>Reminders, groups and AirDrop sharing</li>
+            <li><svg><use href="#check" /></svg>Progress and streak</li>
+          </ul>
+        </div>
+        <div class="plan pro reveal" style="--i:1">
+          <span class="label"><svg class="mark glow"><use href="#m" /></svg>Notido Pro</span>
+          <div class="price">Once<small>no subscription</small></div>
+          <p>Removes the ads and supports the developer. Buy it once and keep it for good.</p>
+          <ul>
+            <li><svg><use href="#check" /></svg>Everything in Free</li>
+            <li><svg><use href="#check" /></svg>No ads, anywhere</li>
+            <li><svg><use href="#check" /></svg>Restore it on a new iPhone or iPad</li>
+            <li><svg><use href="#check" /></svg>Bought Pro in SimplyDone? You still have it</li>
+          </ul>
+          <p class="foot">In the app: Settings → Remove Ads</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final">
+    <div class="wrap reveal">
+      <div class="app-icon"><img src="todo/images/icon.png" width="112" height="112" alt="Notido app icon" /></div>
+      <h2>Start with a list. <em>Or a note.</em></h2>
+      <p class="lead">Free on the App Store, for iPhone and iPad.</p>
+      <a class="store" href="https://apps.apple.com/app/id6815755294">
+        <img src="todo/images/app-store-black.svg" width="150" height="50" alt="Download on the App Store" />
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top"><svg class="mark glow"><use href="#m" /></svg>Notido</a>
+      <small>Formerly SimplyDone</small>
+    </div>
+    <nav aria-label="Footer">
+      <a href="todo/support/">Support</a>
+      <a href="todo/privacy/">Privacy Policy</a>
+      <a href="todo/terms/">Terms of Use</a>
+      <a href="todo/changelog/">What's New</a>
+      <a href="https://0xdevlab.github.io/">0xdevlab</a>
+    </nav>
+  </div>
+</footer>
+
+
+<script src="landing.js"></script>
+</body>
+</html>
